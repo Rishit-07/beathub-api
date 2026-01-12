@@ -1,0 +1,12 @@
+{
+    "Favorites": {
+    "_id": "ObjectId",
+    "userId": "ObjectId (User)",
+    "favoriteArtists": ["ObjectId (Artist)"],
+    "favoriteSongs": ["ObjectId (Song)"],
+    "favoriteAlbums": ["ObjectId (Album)"],
+    "favoritePlaylists": ["ObjectId (Playlist)"],
+    "createdAt": "ISODate",
+    "updatedAt": "ISODate"
+  }
+}

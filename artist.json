@@ -1,0 +1,11 @@
+{
+  "Artist": {
+    "_id": "ObjectId",
+    "name": "string",
+    "bio": "string",
+    "genres": ["string"],
+    "createdAt": "ISODate",
+    "updatedAt": "ISODate"
+  
+}
+}

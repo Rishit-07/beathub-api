@@ -1,0 +1,12 @@
+{
+    "Album": {
+    "_id": "ObjectId",
+    "title": "string",
+    "artistId": "ObjectId (Artist)",
+    "songs": ["ObjectId (Song)"],
+    "releaseDate": "ISODate",
+    "coverImage": "string (URL or path)",
+    "createdAt": "ISODate",
+    "updatedAt": "ISODate"
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "Playlist": {
+    "_id": "ObjectId",
+    "title": "string",
+    "description": "string",
+    "creatorUserId": "ObjectId (User)",
+    "songIds": ["ObjectId (Song)"],
+    "isPublic": "boolean",
+    "createdAt": "ISODate",
+    "updatedAt": "ISODate"
+  }
+}

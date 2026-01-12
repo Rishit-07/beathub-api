@@ -1,0 +1,13 @@
+{
+    "Song": {
+    "_id": "ObjectId",
+    "title": "string",
+    "artistId": "ObjectId (Artist)",
+    "albumId": "ObjectId (Album)",
+    "duration": "number (seconds)",
+    "genres": ["string"],
+    "releaseDate": "ISODate",
+    "createdAt": "ISODate",
+    "updatedAt": "ISODate"
+  }
+}
